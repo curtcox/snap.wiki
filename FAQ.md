@@ -22,7 +22,10 @@ Interoperating with both MQTT and MQTT/UDP might be useful in the future.
 Right now, just Java. Go, Python, Dart, Rust, Ruby, Swift, JavaScript, TypeScript, Erlang, and Clojure are all on my personal radar.
 That long language list just represents things I would like to develop enough so that use of snap doesn't equate to needing to write a port.
 
-# Why don't you support this other language?
+# What wireless protocols do you support?
+Right now, just WiFi (via IP on the host machine). Bluetooth, Zigbee, ZWave, and Lora are all on my personal radar.  
+
+# Why don't you support this other language/protocol/thing?
 I might. Make a case for it.
 
 # How do I write a button/sensor?
