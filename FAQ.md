@@ -19,7 +19,8 @@ Interoperating with both MQTT and MQTT/UDP might be useful in the future.
 # Why don't you store state in a database?
 
 # What languages do you support?
-Right now, just Java. Go, Python, Dart, Rust, Ruby, Swift, JavaScript, and TypeScript are all on my personal radar.
+Right now, just Java. Go, Python, Dart, Rust, Ruby, Swift, JavaScript, TypeScript, Erlang, and Clojure are all on my personal radar.
+That long language list just represents things I would like to develop enough so that use of snap doesn't equate to needing to write a port.
 
 # Why don't you support this other language?
 I might. Make a case for it.
