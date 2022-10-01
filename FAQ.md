@@ -2,8 +2,10 @@
 The name snap is a bit of a triple entendre. 
 - It is a simple _protocol_ that can be used for network announcements. Actually, protocol is an overstatement. It's really just a convention for interpreting a byte array as a message. Some mechanisms of getting the array from place to place are provided, but the message is transport independent.
 - The intent is for things to be easy. "It's a snap".
-- There is a long history of people accomplishing tasks with a snap of their fingers, although it has largely been limited to
-magicians, conjurors, witch-wigglers, wangateurs, and fortune tellers. I want to add computer scientists to that list.
+- There is a long history of people accomplishing tasks with a simple [button press](https://www.youtube.com/watch?v=Aq3rhVK7ctA&t=9s)
+or even a [snap of their fingers](https://www.youtube.com/watch?v=kaTvXInSzQQ&t=16s),
+The latter has largely been limited to magicians, conjurors, witch-wigglers, wangateurs, and fortune tellers.
+I want to add computer scientists to that list.
 
 # Why wouldn't I use an automation platform like [Home Assistant](https://www.home-assistant.io/) instead?
 Maybe that would be better. Either way, interoperating with such things is a future goal.
@@ -48,7 +50,7 @@ If enough other people start to use this that security is a real concern, I will
 
 # What were you thinking?
 - OSGI
-- The Whiteboard Pattern
+- [The Whiteboard Pattern](http://docs.osgi.org/whitepaper/whiteboard-pattern/020-background.html)
 - Software ICs
 - Network Attached Stream Deck
 - Enterprise Message Patterns
