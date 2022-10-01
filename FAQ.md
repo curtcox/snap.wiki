@@ -31,7 +31,8 @@ Right now, just UDP. TCP, IP, HTTP, WebSockets, MQTT, JMS, SQS, AMQP, and Activi
 Right now, just WiFi (via IP on the host machine). Bluetooth, Zigbee, ZWave, and Lora are all on my personal radar.  
 
 # Why don't you support this other language/protocol/thing?
-I might. Make a case for it.
+I might. Make a case for it. 
+The goal is to support as many things as possible so that the ability to get a message from place to place is easy.
 
 # How do I write a button/sensor?
 
