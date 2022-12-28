@@ -24,8 +24,8 @@ Interoperating with both MQTT and MQTT/UDP might be useful in the future.
 Right now, just Java. Go, Python, Dart, Rust, Ruby, Swift, JavaScript, TypeScript, Erlang, and Clojure are all on my personal radar.
 That long language list just represents things I would like to develop enough so that use of snap doesn't equate to needing to write a port.
 
-# What IP protocols do you support?
-Right now, just UDP. TCP, IP, HTTP, WebSockets, MQTT, JMS, SQS, AMQP, and ActivityPub are all on my personal radar.
+# What network protocols do you support?
+Right now, just UDP. TCP, IP, HTTP, WebSockets, [Stomp](https://stomp.github.io/), MQTT, JMS, SQS, AMQP, and ActivityPub are all on my personal radar.
 
 # What wireless protocols do you support?
 Right now, just WiFi (via IP on the host machine). Bluetooth, Zigbee, ZWave, and Lora are all on my personal radar.  
